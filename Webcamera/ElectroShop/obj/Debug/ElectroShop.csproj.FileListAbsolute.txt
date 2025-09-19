@@ -1,0 +1,930 @@
+D:\Sharecode\Computer\ElectroShop\bin\ElectroShop.dll.config
+D:\Sharecode\Computer\ElectroShop\bin\ElectroShop.dll
+D:\Sharecode\Computer\ElectroShop\bin\ElectroShop.pdb
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\csc.exe
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\csc.exe.config
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\csc.rsp
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\csi.exe
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\csi.exe.config
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\csi.rsp
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.AppContext.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Console.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.IO.Compression.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Net.Http.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.ValueTuple.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\vbc.exe
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\vbc.exe.config
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\vbc.rsp
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\VBCSCompiler.exe
+D:\Sharecode\Computer\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+D:\Sharecode\Computer\ElectroShop\bin\EntityFramework.dll
+D:\Sharecode\Computer\ElectroShop\bin\EntityFramework.SqlServer.dll
+D:\Sharecode\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Sharecode\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\Sharecode\Computer\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Sharecode\Computer\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+D:\Sharecode\Computer\ElectroShop\bin\PagedList.dll
+D:\Sharecode\Computer\ElectroShop\bin\PagedList.Mvc.dll
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Helpers.dll
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Mvc.dll
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Razor.dll
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Webpages.dll
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Webpages.Razor.dll
+D:\Sharecode\Computer\ElectroShop\bin\EntityFramework.xml
+D:\Sharecode\Computer\ElectroShop\bin\EntityFramework.SqlServer.xml
+D:\Sharecode\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Sharecode\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\Sharecode\Computer\ElectroShop\bin\PagedList.xml
+D:\Sharecode\Computer\ElectroShop\bin\PagedList.Mvc.xml
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Razor.xml
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Webpages.xml
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Webpages.Razor.xml
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Helpers.xml
+D:\Sharecode\Computer\ElectroShop\bin\System.Web.Mvc.xml
+D:\Sharecode\Computer\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.dll
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.pdb
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.csprojAssemblyReference.cache
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.Migrations.InitialCreate.resources
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.GenerateResource.cache
+D:\Sharecode\Computer\ElectroShop\obj\Debug\ElectroShop.Migrations.one.resources
+D:\Sharecode\New folder\Computer\ElectroShop\bin\ElectroShop.dll.config
+D:\Sharecode\New folder\Computer\ElectroShop\bin\ElectroShop.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\ElectroShop.pdb
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\csc.exe
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\csc.exe.config
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\csc.rsp
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\csi.exe
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\csi.exe.config
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\csi.rsp
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.AppContext.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Console.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.IO.Compression.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Net.Http.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.ValueTuple.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\vbc.exe
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\vbc.exe.config
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\vbc.rsp
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\VBCSCompiler.exe
+D:\Sharecode\New folder\Computer\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+D:\Sharecode\New folder\Computer\ElectroShop\bin\EntityFramework.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\EntityFramework.SqlServer.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\PagedList.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\PagedList.Mvc.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Helpers.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Mvc.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Razor.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Webpages.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Webpages.Razor.dll
+D:\Sharecode\New folder\Computer\ElectroShop\bin\EntityFramework.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\EntityFramework.SqlServer.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\PagedList.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\PagedList.Mvc.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Razor.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Webpages.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Webpages.Razor.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Helpers.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\System.Web.Mvc.xml
+D:\Sharecode\New folder\Computer\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Sharecode\New folder\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+D:\Sharecode\New folder\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+D:\Sharecode\New folder\Computer\ElectroShop\obj\Debug\ElectroShop.dll
+D:\Sharecode\New folder\Computer\ElectroShop\obj\Debug\ElectroShop.pdb
+D:\Sharecode\New folder\Computer\ElectroShop\obj\Debug\ElectroShop.csprojAssemblyReference.cache
+E:\Downloads\Computer\Computer\ElectroShop\bin\ElectroShop.dll.config
+E:\Downloads\Computer\Computer\ElectroShop\bin\ElectroShop.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\ElectroShop.pdb
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\csc.exe
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\csc.exe.config
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\csc.rsp
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\csi.exe
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\csi.exe.config
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\csi.rsp
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.AppContext.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Console.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.IO.Compression.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Net.Http.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.ValueTuple.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\vbc.exe
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\vbc.exe.config
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\vbc.rsp
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\VBCSCompiler.exe
+E:\Downloads\Computer\Computer\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+E:\Downloads\Computer\Computer\ElectroShop\bin\EntityFramework.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\EntityFramework.SqlServer.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\PagedList.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\PagedList.Mvc.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Helpers.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Mvc.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Razor.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Webpages.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Webpages.Razor.dll
+E:\Downloads\Computer\Computer\ElectroShop\bin\EntityFramework.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\EntityFramework.SqlServer.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\PagedList.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\PagedList.Mvc.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Razor.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Webpages.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Webpages.Razor.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Helpers.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\System.Web.Mvc.xml
+E:\Downloads\Computer\Computer\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Downloads\Computer\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.AssemblyReference.cache
+E:\Downloads\Computer\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+E:\Downloads\Computer\Computer\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+E:\Downloads\Computer\Computer\ElectroShop\obj\Debug\ElectroShop.dll
+E:\Downloads\Computer\Computer\ElectroShop\obj\Debug\ElectroShop.pdb
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll.config
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.pdb
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe.config
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.rsp
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe.config
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.rsp
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.AppContext.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Console.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Http.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.ValueTuple.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe.config
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.rsp
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\PagedList.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\PagedList.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Computer\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.AssemblyReference.cache
+D:\Computer\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+D:\Computer\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+D:\Computer\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.dll
+D:\Computer\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.pdb
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.pdb
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.AppContext.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Console.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Http.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.ValueTuple.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.AssemblyReference.cache
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.pdb
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\ElectroShop.dll.config
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\ElectroShop.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\ElectroShop.pdb
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\csc.exe
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\csc.exe.config
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\csc.rsp
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\csi.exe
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\csi.exe.config
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\csi.rsp
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.AppContext.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Console.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Net.Http.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.ValueTuple.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\vbc.exe
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\vbc.exe.config
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\vbc.rsp
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EntityFramework.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\PagedList.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\PagedList.Mvc.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Helpers.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Mvc.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Razor.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Webpages.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EntityFramework.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\PagedList.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\PagedList.Mvc.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Razor.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Webpages.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Helpers.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Web.Mvc.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.AssemblyReference.cache
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\obj\Debug\ElectroShop.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\obj\Debug\ElectroShop.pdb
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EPPlus.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EPPlus.Interfaces.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EPPlus.System.Drawing.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Buffers.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.ComponentModel.Annotations.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Memory.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Numerics.Vectors.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\EPPlus.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Buffers.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Memory.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Numerics.Vectors.xml
+D:\2024_ASP.NET MOI\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\ElectroShop.dll.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\ElectroShop.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\ElectroShop.pdb
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\csc.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\csc.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\csc.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\csi.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\csi.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\csi.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.AppContext.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Console.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Net.Http.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.ValueTuple.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\vbc.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\vbc.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\vbc.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EntityFramework.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EPPlus.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EPPlus.Interfaces.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EPPlus.System.Drawing.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\PagedList.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\PagedList.Mvc.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Buffers.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.ComponentModel.Annotations.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Memory.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Numerics.Vectors.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Helpers.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Mvc.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Razor.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Webpages.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EntityFramework.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\EPPlus.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\PagedList.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\PagedList.Mvc.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Buffers.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Memory.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Numerics.Vectors.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Razor.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Webpages.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Helpers.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Web.Mvc.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.AssemblyReference.cache
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\obj\Debug\ElectroShop.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\obj\Debug\ElectroShop.pdb
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\PayPalCheckoutSdk.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\PayPalHttp-Dotnet.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Newtonsoft.Json.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Newtonsoft.Json.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\QRCoder.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Net.Http.Json.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Text.Encodings.Web.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Text.Json.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Threading.Tasks.Extensions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.ValueTuple.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Net.Http.Json.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Text.Encodings.Web.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Text.Json.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.Threading.Tasks.Extensions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\System.ValueTuple.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Binder.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Http.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Options.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\OpenAI_API.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Binder.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Http.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.Abstractions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Options.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\Microsoft.Extensions.Primitives.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\ElectroShop\bin\OpenAI_API.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.pdb
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.AppContext.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Console.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Http.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.ValueTuple.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.rsp
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EPPlus.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EPPlus.Interfaces.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EPPlus.System.Drawing.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Binder.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Http.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Options.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Primitives.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Newtonsoft.Json.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\OpenAI_API.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\PagedList.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\PayPalCheckoutSdk.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\PayPalHttp-Dotnet.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\QRCoder.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Buffers.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.ComponentModel.Annotations.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Memory.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Net.Http.Json.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Numerics.Vectors.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Text.Encodings.Web.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Text.Json.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Threading.Tasks.Extensions.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.ValueTuple.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\EPPlus.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Binder.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Http.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.Abstractions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Options.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Primitives.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Newtonsoft.Json.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\OpenAI_API.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\PagedList.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Buffers.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Memory.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Net.Http.Json.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Numerics.Vectors.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Text.Encodings.Web.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Text.Json.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Threading.Tasks.Extensions.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.ValueTuple.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.AssemblyReference.cache
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.dll
+E:\Documents\Visual Studio 2022\DoAn_ASP\Webcamera (1)\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.pdb
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll.config
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\ElectroShop.pdb
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.exe.config
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csc.rsp
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.exe.config
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\csi.rsp
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.AppContext.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Console.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Http.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Net.Sockets.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.ValueTuple.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.exe.config
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\vbc.rsp
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EPPlus.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EPPlus.Interfaces.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EPPlus.System.Drawing.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Http.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Options.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Primitives.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Newtonsoft.Json.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\OpenAI_API.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PayPalCheckoutSdk.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PayPalHttp-Dotnet.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\QRCoder.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Buffers.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.ComponentModel.Annotations.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Memory.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Net.Http.Json.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Numerics.Vectors.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Text.Encodings.Web.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Text.Json.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.ValueTuple.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EntityFramework.SqlServer.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\EPPlus.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Configuration.Binder.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Http.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Options.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.Extensions.Primitives.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Newtonsoft.Json.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\OpenAI_API.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\PagedList.Mvc.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Buffers.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Memory.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Net.Http.Json.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Numerics.Vectors.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Text.Encodings.Web.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Text.Json.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.ValueTuple.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Razor.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Deployment.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Webpages.Razor.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Helpers.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\System.Web.Mvc.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.AssemblyReference.cache
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.csproj.CopyComplete
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.dll
+C:\Users\DELL\Downloads\Webcamera\Webcamera\Webcamera\ElectroShop\obj\Debug\ElectroShop.pdb
